@@ -35,7 +35,7 @@ Ensuite il faut redémarrer l'ordinateur.
 
 Retourner dans l'invite de commande en mode admin et utilisé les fonction suivante :
 
-uno-check --fix   et   uno-check --force-dotnet
+`uno-check --fix   et   uno-check --force-dotnet`
 
 [Liste de toutes les commande UNO-Check](https://platform.uno/docs/articles/uno-check.html#-f---fix-fix-without-prompt)
 
