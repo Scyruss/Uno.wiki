@@ -2,7 +2,7 @@ Dans une premier temps il faut aller dans le répertoire ou l'on veux sauvegarde
 
 **Pour pouvoir créer un keystore et pouvoir signer son application :**
 
-Pour cela, il faut utiliser cette commande dans le CMD (Il faut personnaliser le nomdukeystore et le nom delalias):
+Pour cela, il faut utiliser cette commande dans le CMD windows (Il faut personnaliser le nomdukeystore et le nom delalias):
 
 `
 keytool -genkey -v -keystore nomdukeystore.keystore -alias nomdelalias -keyalg RSA -keysize 2048 -validity 10000
