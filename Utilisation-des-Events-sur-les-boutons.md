@@ -6,7 +6,8 @@ Méthodes alternatives pour ajouter un Event :
 
 Code C# :
 
-`namespace App1
+`
+namespace App1
 {
     /// <summary>
     /// An empty page that can be used on its own or navigated to within a Frame.
@@ -23,7 +24,8 @@ Code C# :
 
         }
     }
-}`
+}
+`
 
 Code XAML du bouton :
 
