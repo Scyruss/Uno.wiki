@@ -4,7 +4,7 @@
 ***
 
 
-### En premier aller sur le lien suivant et suivre les instruction : 
+**En premier aller sur le lien suivant et suivre les instruction : **
 
 [Lien installation avec Visual Studio](https://platform.uno/docs/articles/get-started-vs.html)
 
