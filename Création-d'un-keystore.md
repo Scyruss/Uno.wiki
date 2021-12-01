@@ -32,3 +32,7 @@ Génération d'une paire de clés RSA de 2 048 bits et d'un certificat auto-sig
         pour : CN=Unknown, OU=Unknown, O=Unknown, L=Unknown, ST=Unknown, C=Unknown
 [Stockage de nomdukeystore.keystore]
 ```
+
+Ensuite entrer ces information dans les paramètres du projet android
+
+![](https://github.com/Scyruss/Uno/blob/main/WebImage/KeyStore.png)
