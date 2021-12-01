@@ -16,6 +16,8 @@ Pour cela il faut ouvrir l'invite de commande (en mode administrateur) puis suiv
 
 **A toute les question qui seront poser sur UNO-Check Répondre YES.**
 
+***
+
 Ensuite une erreur devrait persister, pour la corriger il faut taper dans la barre de rechercher windows : **Features**
 
 Dans ce menu il faut cocher les cases :
@@ -25,6 +27,11 @@ Dans ce menu il faut cocher les cases :
 * Platforme d'ordinateur virtuel
 
 Ensuite il faut redémarrer l'ordinateur.
+
+
+***
+
+**L'installation est presque terminé 💯 !**
 
 Retourner dans l'invite de commande en mode admin et utilisé les fonction suivante :
 
