@@ -20,6 +20,8 @@ Pour cela il faut ouvrir l'invite de commande (en mode administrateur) puis suiv
 
 Ensuite une erreur devrait persister, pour la corriger il faut taper dans la barre de rechercher windows : **Features**
 
+![](https://github.com/Scyruss/Uno/blob/main/WebImage/Img.PNG)
+
 Dans ce menu il faut cocher les cases :
 
 * Sous-système Windows pour linux
