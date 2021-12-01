@@ -1,6 +1,8 @@
 Dans une premier temps il faut aller dans le répertoire ou l'on veux sauvegarder le keystore avec la commande `cd ...`
 
-Pour pouvoir créer un keystore et pouvoir signer son application il faut utiliser cette commande (Il faut personnaliser le nomdukeystore et le nom delalias):
+**Pour pouvoir créer un keystore et pouvoir signer son application :**
+
+il faut utiliser cette commande (Il faut personnaliser le nomdukeystore et le nom delalias):
 
 `
 keytool -genkey -v -keystore nomdukeystore.keystore -alias nomdelalias -keyalg RSA -keysize 2048 -validity 10000
