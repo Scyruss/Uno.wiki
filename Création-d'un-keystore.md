@@ -33,6 +33,6 @@ Génération d'une paire de clés RSA de 2 048 bits et d'un certificat auto-sig
 [Stockage de nomdukeystore.keystore]
 ```
 
-Ensuite entrer ces information dans les paramètres du projet android : _ProjetAndroid -> Propriété_
+**Ensuite entrer ces information dans les paramètres du projet android :** _ProjetAndroid -> Propriété_
 
 ![](https://github.com/Scyruss/Uno/blob/main/WebImage/KeyStore.png)
