@@ -22,3 +22,5 @@ Il faut instantier un object de la class **ContentDialog** :
 
             ContentDialogResult result = await noWifiDialog.ShowAsync();
         }
+
+![](https://github.com/Scyruss/Uno/blob/main/WebImage/Boite_De_Liagog.PNG)
