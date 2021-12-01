@@ -12,6 +12,8 @@ Un fois que tout est installer il faut utiliser UNO-Check afin de vérifier l'in
 
 Pour cela il faut ouvrir l'invite de commande (en mode administrateur) puis suivre le tutoriel de UNO :
 
+![](https://github.com/Scyruss/Uno/blob/main/WebImage/Uno-Check.PNG)
+
 [lien pour l'utilisation de UNO check](https://platform.uno/docs/articles/uno-check.html)
 
 **A toute les question qui seront poser sur UNO-Check Répondre YES.**
