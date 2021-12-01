@@ -8,7 +8,7 @@ il faut utiliser cette commande (Il faut personnaliser le nomdukeystore et le no
 keytool -genkey -v -keystore nomdukeystore.keystore -alias nomdelalias -keyalg RSA -keysize 2048 -validity 10000
 `
 
-Ensuite on vous demandera de rentrer le mot de passes et quelques information que l'on peux l'aisser vide.
+Ensuite on vous demandera de entrer le mot de passes et quelques information que l'on peux l'aisser vide.
 
 ```
 Entrez le mot de passe du fichier de clés :
