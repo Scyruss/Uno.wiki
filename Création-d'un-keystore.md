@@ -1,4 +1,14 @@
-> `keytool -genkey -v -keystore nomdukeystore.keystore -alias nomdelalias -keyalg RSA -keysize 2048 -validity 10000
+Dans une premier temps il faut aller dans le répertoire ou l'on veux sauvegarder le keystore avec la commande `cd ...`
+
+Pour pouvoir créer un keystore et pouvoir signer son application il faut utiliser cette commande (Il faut personnaliser le nomdukeystore et le nom delalias):
+
+`
+keytool -genkey -v -keystore nomdukeystore.keystore -alias nomdelalias -keyalg RSA -keysize 2048 -validity 10000
+`
+
+Ensuite on vous demandera de rentrer le mot de passes et quelques information que l'on peux l'aisser vide.
+
+```
 Entrez le mot de passe du fichier de clés :
 Ressaisissez le nouveau mot de passe :
 Quels sont vos nom et prénom ?
@@ -18,4 +28,5 @@ Est-ce CN=Unknown, OU=Unknown, O=Unknown, L=Unknown, ST=Unknown, C=Unknown ?
 
 Génération d'une paire de clés RSA de 2 048 bits et d'un certificat auto-signé (SHA256withRSA) d'une validité de 10 000 jours
         pour : CN=Unknown, OU=Unknown, O=Unknown, L=Unknown, ST=Unknown, C=Unknown
-[Stockage de nomdukeystore.keystore]`
+[Stockage de nomdukeystore.keystore]
+```
