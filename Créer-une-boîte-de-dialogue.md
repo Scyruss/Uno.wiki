@@ -10,6 +10,8 @@ Il faut instantier un object de la class **ContentDialog** :
 
 ***
 
+**Boite de dialogue simple :**
+
 
         private async void DisplayNoWifiDialog()
         {
@@ -24,3 +26,32 @@ Il faut instantier un object de la class **ContentDialog** :
         }
 
 ![](https://github.com/Scyruss/Uno/blob/main/WebImage/Boite_De_Liagog.PNG)
+
+**Boite de dialogue avec une question :**
+
+      private async void DisplayDeleteFileDialog()
+      {
+           ContentDialog deleteFileDialog = new ContentDialog
+          {
+             Title = "Delete file permanently?",
+             Content = "If you delete this file, you won't be able to recover it. Do you want to delete it?",
+             PrimaryButtonText = "Delete",
+             CloseButtonText = "Cancel"
+          };
+
+          ContentDialogResult result = await deleteFileDialog.ShowAsync();
+
+          // Delete the file if the user clicked the primary button.
+          /// Otherwise, do nothing.
+          if (result == ContentDialogResult.Primary)
+          {
+             // Delete the file.
+          }
+          else
+          {
+          // The user clicked the CLoseButton, pressed ESC, Gamepad B, or the system back button.
+         // Do nothing.
+          }
+
+      }
+  
