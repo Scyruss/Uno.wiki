@@ -24,4 +24,9 @@ Code XAML du bouton :
 
 `<Button Content="Button" Margin="274,65,0,0" VerticalAlignment="Top" Height="92" Width="201" Click="{x:Bind MyClick}" />`
 
+**Deuxième solution écrire la fonction a la main 👍:**
 
+void OnClick2(object sender, RoutedEventArgs e)
+{
+    btn2.Background = Brushes.Pink;
+}
