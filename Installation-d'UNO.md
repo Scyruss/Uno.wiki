@@ -6,7 +6,7 @@
 
 **En premier aller sur le lien suivant et suivre les instruction : **
 
-[Lien installation avec Visual Studio](https://platform.uno/docs/articles/get-started-vs.html)
+[Lien installation avec Visual Studio](https://platform.uno/docs/articles/get-started-vs-2022.html)
 
 Un fois que tout est installer il faut utiliser UNO-Check afin de vérifier l'installation net corriger les erreur de pakcage :
 
