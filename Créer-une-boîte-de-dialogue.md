@@ -6,6 +6,7 @@ Il faut instantier un object de la class **ContentDialog** :
 
 * [Documentation boite de dialogue](https://docs.microsoft.com/fr-fr/windows/apps/design/controls/dialogs-and-flyouts/dialogs)
 * [Documentation ContentDialog](https://docs.microsoft.com/fr-fr/uwp/api/Windows.UI.Xaml.Controls.ContentDialog?view=winrt-22000)
+* [SemaphoreSlim Class](https://docs.microsoft.com/fr-fr/dotnet/api/system.threading.semaphoreslim?view=net-6.0)
 
 
 ***
