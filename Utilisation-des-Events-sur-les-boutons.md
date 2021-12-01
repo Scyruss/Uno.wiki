@@ -1,4 +1,4 @@
-Les events sont aujourd'hui un peu BUGED il est impossible de double clicker sur un bouton et d'ajouter un **Event automatiquement**
+Les events sont aujourd'hui un peu **BUGED** il est impossible de double clicker sur un bouton et d'ajouter un **Event automatiquement**
 
 [Lien UNO pour ce problème](https://platform.uno/docs/articles/get-started-wizard.html#event-handler-cannot-be-added-automatically)
 
